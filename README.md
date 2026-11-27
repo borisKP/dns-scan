@@ -56,14 +56,19 @@
 
 ## 界面预览
 
-> 待补充真机截图。请将 APP 打开后的界面截图发我（建议 2–6 张：地图首页、DNS 探测列表、服务探测、深度诊断、优化前后对比），我会上传到 `docs/screenshots/` 并嵌入下表。
+以下截图来自 Android 模拟器真机运行（Android 15 / 1080×2400），展示 APP 主要界面。
 
-| 界面 | 预览 |
-| :--- | :--- |
-| 网络地图首页 | _待补充_ |
-| DNS 探测与切换 | _待补充_ |
-| 服务连接质量 | _待补充_ |
-| 4 阶段深度诊断 | _待补充_ |
+| 网络地图首页 | DNS 矩阵 |
+| :---: | :---: |
+| ![网络地图首页](docs/screenshots/01_home.png) | ![DNS 矩阵](docs/screenshots/02_dns_matrix.png) |
+
+| 应用质量探测 | 家庭网络 4 阶段深度诊断 |
+| :---: | :---: |
+| ![应用探测](docs/screenshots/03_app_probe.png) | ![深度诊断](docs/screenshots/04_deep_diagnosis.png) |
+
+| 诊断说明与优化清单 |
+| :---: |
+| ![诊断详情](docs/screenshots/05_diagnosis_detail.png) |
 
 ## 下载安装
 
