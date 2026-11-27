@@ -58,6 +58,8 @@
 
 以下截图来自 Android 模拟器真机运行（Android 15 / 1080×2400），展示 APP 主要界面。
 
+> **隐私说明**：截图中的 IP 地址与城市信息为**脱敏示意值**（香港示例），非实际网络出口，仅用于界面展示。
+
 | 网络地图首页 | DNS 矩阵 |
 | :---: | :---: |
 | ![网络地图首页](docs/screenshots/01_home.png) | ![DNS 矩阵](docs/screenshots/02_dns_matrix.png) |
